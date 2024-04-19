@@ -1,1 +1,1 @@
-Welcome to the CEN 3078 Class Project: Balancing GAN Algorithm for Cyberattack Datasets wiki!
+# Welcome to the CEN 3078 Class Project: Balancing GAN Algorithm for Cyberattack Datasets wiki!
