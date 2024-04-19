@@ -6,6 +6,8 @@ This wiki page contains information about the project. Below are the major secti
 
 **Contributing:** The set of guidelines for community additions to the project.
 
+**Contributors:** The list of people that contributed to the project.
+
 **Reporting Bugs:** Guidelines for reporting any bugs to the developers.
 
 **Reporting Security Issues:** Similar to previous section, but for security concerns.
