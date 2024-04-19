@@ -20,11 +20,11 @@ We welcome the following types of contributions:
 
 ## Code of Conduct
 
-Please adhere to our [Code of Conduct](https://github.com/IntrixTheName/Error404/wiki/Code-of-Conduct) when participating in this project.
+Please adhere to our [Code of Conduct](https://github.com/Keko787/CEN-3078-Class-Project-Balancing-Gan-Algorithm-for-cyber-attack-datasets/wiki/Code-of-Conduct) when participating in this project.
 
 ## Licensing
 
-Our project is licensed under the [MIT License](https://github.com/IntrixTheName/Error404/blob/main/LICENSE). By contributing, you agree to license your contributions under the same terms.
+Our project is licensed under the [MIT License](https://github.com/Keko787/CEN-3078-Class-Project-Balancing-Gan-Algorithm-for-cyber-attack-datasets/blob/main/LICENSE). By contributing, you agree to license your contributions under the same terms.
 
 
 
