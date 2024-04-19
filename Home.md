@@ -1,6 +1,6 @@
 # Welcome to the CEN 3078 Class Project: Balancing GAN Algorithm for Cyberattack Datasets wiki!
 
-This wiki page contains information about the project, including installation, usage, and project context. Below are the major sections and a summary of the contained content:
+This wiki page contains information about the project. Below are the major sections and a summary of the contained content:
 
 **Code of Conduct:** The guiding ethics of the project and more general context about the project as a whole.
 
