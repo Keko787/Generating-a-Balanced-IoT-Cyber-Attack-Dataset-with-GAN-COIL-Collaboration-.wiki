@@ -9,4 +9,4 @@ If you come across a bug or issue while running our project, you can report it t
 
 Thank you for providing feedback on our work.  It helps us all become better programmers and better software engineers.  :)
 
-> **NOTE:** If you see *actual* bugs such as mosquitos or flies on your screen, those are not a result of our extension and may, in fact, be in your room.  We cannot be held liable for real bugs in your room, but we recommend you exterminate them with **extreme** prejudice.
+> **NOTE:** If you see *actual* bugs such as mosquitos or flies on your screen, those are not a result of our code and may, in fact, be in your room.  We cannot be held liable for real bugs in your room, but we recommend you exterminate them with **extreme** prejudice.
